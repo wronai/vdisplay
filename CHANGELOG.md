@@ -106,6 +106,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Verifier vision LLM fallback after failed `ocr_contains` / `anchor_visible`
 - Optional screenshot enrichment via `img2nl_enrich` when `VDISPLAY_VISION_LLM_MODE=enrich|both`
 
+## [0.1.59] - 2026-12-26
+
+### Added
+- `vdisplay.monitors`: monitor source selection and the check that a capture comes from the expected monitor.
+- `vdisplay.vql`: reading of VQL sidecar files.
+
 ## [0.1.58] - 2026-07-19
 
 ### Docs
